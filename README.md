@@ -1,2 +1,4 @@
 # Sighter-crosshair-app
-A modern Windows application for creating, customizing, and managing gaming crosshairs.
+Sighter Crosshair App
+A modern Windows application for creating, customizing, previewing, and managing gaming crosshairs.
+Developed by OxPx1.
